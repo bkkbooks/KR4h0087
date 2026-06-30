@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR4h0087/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR4h0087/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 玉山紀遊
+  date: '2015-08-25 00:35:42.242050'
+  source:
+    repository: kanripo
+    path: KR4h0087
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR4h0087_000-WYG.yaml, hash: 'sha256:290a67d474ae3c7892c0cb63fa1f631d5db8130a40687df93cbb4973859ab2d6'}
+  - {seq: 1, filename: KR4h0087_001-WYG.yaml, hash: 'sha256:a8c34823cd4fcf0a8a7fbce5480618d8515517309627566696051edd991fbafe'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4h0087_000-WYG.markers.yaml, hash: 'sha256:2c413210a646f7b064f33efab33de5f04f966ec8d953b1c9c833d76e93fbabaf'}
+  - {seq: 1, role: markers, filename: assets/KR4h0087_001-WYG.markers.yaml, hash: 'sha256:4e83eb9601093327e27846f747e3dbcde2353a86aae5b1a695e3872a59021b0f'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4h0087_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 327
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4h0087_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 14321
+  label: 玉山紀遊
+  type: section
+  level: 1
+hash: sha256:9a66a15b53eb771153d857682a6a56f70a08f89fdbfd02e3f3a361cc33a20513
