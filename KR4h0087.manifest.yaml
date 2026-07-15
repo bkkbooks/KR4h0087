@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR4h0087/v1
 canonical_location: https://kanripo.org/bkk/KR4h0087/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 玉山紀遊
   date: '2015-08-25 00:35:42.242050'
@@ -20,11 +20,11 @@ editions:
   label: 【四庫全書・文淵閣】
 assets:
   parts:
-  - {seq: 0, filename: KR4h0087_000.yaml, hash: 'sha256:0c0e2915b73e66ee7e81e341b08ac3c101d92ac4b9a17fb992cd1836837553a0'}
-  - {seq: 1, filename: KR4h0087_001.yaml, hash: 'sha256:2bf987c73c190850490f0b0bb2758a686d3c016608f2677d2e60b07c9ca98318'}
+  - {seq: 0, filename: KR4h0087_000.yaml, hash: 'sha256:473266abcb963a7997e60db8cd368972ed392ee10378d390218538e0f2d3a689'}
+  - {seq: 1, filename: KR4h0087_001.yaml, hash: 'sha256:557c2412b17cf2b92a224e233e9d8f3b68aab4553c2d712fcc55bb02d3c5fe5f'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4h0087_000.markers.yaml, hash: 'sha256:12e15e5558c791c13a8fe3f274a5db2c77d952bad6981648eb9cf86261803b76'}
-  - {seq: 1, role: markers, filename: assets/KR4h0087_001.markers.yaml, hash: 'sha256:2912779e8f4ac7c52cf3f341cb949bf60577b14d230cc31791703a0a7be2410f'}
+  - {seq: 0, role: markers, filename: assets/KR4h0087_000.markers.yaml, hash: 'sha256:af67f75cfc0812649a1c74c7964b4523841428cbacdd08cd68ab0201410769f4'}
+  - {seq: 1, role: markers, filename: assets/KR4h0087_001.markers.yaml, hash: 'sha256:11667990fc0c278cf34e08ed957969c77bd0ba637e2962329445c88449130328'}
 table_of_contents:
 - ref:
     seq: 0
@@ -46,4 +46,7 @@ table_of_contents:
   label: 玉山紀遊
   type: section
   level: 1
-hash: sha256:ac2af6271c10f0391c51cbb496218774c33df2ba9fba723de6cfdf0b36b7fd9d
+hash: sha256:d08d117b7a88e08e222065bcfa385355446627f7b92a819d8579ee6657c69380
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
