@@ -23,8 +23,8 @@ assets:
   - {seq: 0, filename: KR4h0087_000.yaml, hash: 'sha256:473266abcb963a7997e60db8cd368972ed392ee10378d390218538e0f2d3a689'}
   - {seq: 1, filename: KR4h0087_001.yaml, hash: 'sha256:557c2412b17cf2b92a224e233e9d8f3b68aab4553c2d712fcc55bb02d3c5fe5f'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4h0087_000.markers.yaml, hash: 'sha256:af67f75cfc0812649a1c74c7964b4523841428cbacdd08cd68ab0201410769f4'}
-  - {seq: 1, role: markers, filename: assets/KR4h0087_001.markers.yaml, hash: 'sha256:11667990fc0c278cf34e08ed957969c77bd0ba637e2962329445c88449130328'}
+  - {seq: 0, role: markers, filename: assets/KR4h0087_000.markers.yaml, hash: 'sha256:639344da768ea0ce8d589eafb46a877b74f3926ba5784ef13e22861a31ac788e'}
+  - {seq: 1, role: markers, filename: assets/KR4h0087_001.markers.yaml, hash: 'sha256:f355a22e121e97c38f2d25dd8ac3bbe4eb07e181e7155ec5c282ba3e2b0c766f'}
 table_of_contents:
 - ref:
     seq: 0
@@ -46,7 +46,7 @@ table_of_contents:
   label: 玉山紀遊
   type: section
   level: 1
-hash: sha256:d08d117b7a88e08e222065bcfa385355446627f7b92a819d8579ee6657c69380
+hash: sha256:09e9c9beb8e8b76f74b40666fd08926a816f484fb243a67ff14a65efe3cdadde
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

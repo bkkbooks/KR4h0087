@@ -20,8 +20,8 @@ assets:
   - {seq: 0, filename: KR4h0087_000-WYG.yaml, hash: 'sha256:290a67d474ae3c7892c0cb63fa1f631d5db8130a40687df93cbb4973859ab2d6'}
   - {seq: 1, filename: KR4h0087_001-WYG.yaml, hash: 'sha256:a8c34823cd4fcf0a8a7fbce5480618d8515517309627566696051edd991fbafe'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4h0087_000-WYG.markers.yaml, hash: 'sha256:2c413210a646f7b064f33efab33de5f04f966ec8d953b1c9c833d76e93fbabaf'}
-  - {seq: 1, role: markers, filename: assets/KR4h0087_001-WYG.markers.yaml, hash: 'sha256:4e83eb9601093327e27846f747e3dbcde2353a86aae5b1a695e3872a59021b0f'}
+  - {seq: 0, role: markers, filename: assets/KR4h0087_000-WYG.markers.yaml, hash: 'sha256:eda2412067e2f72cc0d95e3c11d6d22e225e981de1940a6ee76ab5a71e6120cd'}
+  - {seq: 1, role: markers, filename: assets/KR4h0087_001-WYG.markers.yaml, hash: 'sha256:b092c77781f3a48fab88c5f8eea215d17437df88aa90effbcb2ddf90e5428a73'}
 table_of_contents:
 - ref:
     seq: 0
@@ -43,4 +43,4 @@ table_of_contents:
   label: 玉山紀遊
   type: section
   level: 1
-hash: sha256:9a66a15b53eb771153d857682a6a56f70a08f89fdbfd02e3f3a361cc33a20513
+hash: sha256:8acb08d278906f01bf018a8929e75453be2020391c4f82f14cc1357903020215
